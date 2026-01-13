@@ -1,0 +1,6 @@
+name: Blueprint Builder
+type: module
+description: Generate content entities from a blueprint (content model).
+package: Blueprint
+core: 8.x
+core_version_requirement: ^8 || ^9 || ^10

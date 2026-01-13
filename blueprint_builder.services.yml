@@ -1,0 +1,7 @@
+services:
+  blueprint_builder.plain_text_parser:
+    class: Drupal\blueprint_builder\Service\PlainTextParser
+    arguments: ['@config.factory']
+  blueprint_builder.blueprint_processor:
+    class: Drupal\blueprint_builder\Service\BlueprintProcessor
+    arguments: ['@config.factory']

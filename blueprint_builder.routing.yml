@@ -1,0 +1,7 @@
+blueprint_builder.prototype_form:
+  path: '/blueprint-builder/prototype'
+  defaults:
+    _title: 'Blueprint Builder Prototype'
+    _form: '\Drupal\blueprint_builder\Form\BlueprintForm'
+  requirements:
+    _permission: 'access content'
